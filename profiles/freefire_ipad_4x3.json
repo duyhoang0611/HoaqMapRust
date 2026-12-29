@@ -1,0 +1,246 @@
+{
+  "aspect": 1.333,
+  "buttons": [
+    {
+      "hold": true,
+      "key": "mouse_left",
+      "name": "Bắn trái",
+      "x": 0.14,
+      "y": 0.58
+    },
+    {
+      "hold": true,
+      "key": "h",
+      "name": "H (Pick up items)",
+      "x": 0.911,
+      "y": 0.2058
+    },
+    {
+      "hold": true,
+      "key": "g",
+      "name": "G (Pick up items)",
+      "x": 0.9454,
+      "y": 0.2034
+    },
+    {
+      "hold": true,
+      "key": "f",
+      "name": "F (Pick up items)",
+      "x": 0.9815,
+      "y": 0.2021
+    },
+    {
+      "hold": true,
+      "key": "f",
+      "name": "F (Interact)",
+      "x": 0.7157,
+      "y": 0.5108
+    },
+    {
+      "hold": true,
+      "key": "mouse_right",
+      "name": "Ngắm",
+      "x": 0.9616,
+      "y": 0.5254
+    },
+    {
+      "hold": true,
+      "key": "1",
+      "name": "1 (Change weapon)",
+      "x": 0.9147,
+      "y": 0.1368
+    },
+    {
+      "hold": true,
+      "key": "2",
+      "name": "2 (Change weapon)",
+      "x": 0.9489,
+      "y": 0.1322
+    },
+    {
+      "hold": true,
+      "key": "3",
+      "name": "3 (Change weapon)",
+      "x": 0.9825,
+      "y": 0.1335
+    },
+    {
+      "hold": true,
+      "key": "r",
+      "name": "Nạp đạn",
+      "x": 0.9388,
+      "y": 0.073
+    },
+    {
+      "hold": true,
+      "key": "lshift",
+      "name": "Chạy nhanh",
+      "x": 0.1586,
+      "y": 0.4595
+    },
+    {
+      "hold": true,
+      "key": "space",
+      "name": "Nhảy",
+      "x": 0.9564,
+      "y": 0.7003
+    },
+    {
+      "hold": true,
+      "key": "c",
+      "name": "Ngồi",
+      "x": 0.9534,
+      "y": 0.9002
+    },
+    {
+      "hold": true,
+      "key": "z",
+      "name": "Nằm",
+      "x": 0.8627,
+      "y": 0.917
+    },
+    {
+      "hold": true,
+      "key": "g",
+      "name": "G (General)",
+      "x": 0.7137,
+      "y": 0.6254
+    },
+    {
+      "hold": true,
+      "key": "5",
+      "name": "Hồi máu",
+      "x": 0.0447,
+      "y": 0.5861
+    },
+    {
+      "hold": true,
+      "key": "tab",
+      "name": "Ba lô",
+      "x": 0.0374,
+      "y": 0.4821
+    },
+    {
+      "hold": true,
+      "key": "m",
+      "name": "Bản đồ",
+      "x": 0.0896,
+      "y": 0.1491
+    },
+    {
+      "hold": true,
+      "key": "g",
+      "name": "G (Interact)",
+      "x": 0.6274,
+      "y": 0.5035
+    },
+    {
+      "hold": true,
+      "key": "t",
+      "name": "Mic",
+      "x": 0.1843,
+      "y": 0.0349
+    },
+    {
+      "hold": true,
+      "key": "y",
+      "name": "Âm thanh",
+      "x": 0.1839,
+      "y": 0.1088
+    },
+    {
+      "hold": true,
+      "key": "f",
+      "name": "F (Driving)",
+      "x": 0.6673,
+      "y": 0.4283
+    },
+    {
+      "hold": true,
+      "key": "g",
+      "name": "G (Driving)",
+      "x": 0.748,
+      "y": 0.4373
+    },
+    {
+      "hold": true,
+      "key": "backquote",
+      "name": "Nút ~",
+      "x": 0.8134,
+      "y": 0.37
+    },
+    {
+      "hold": true,
+      "key": "e",
+      "name": "E (MISC)",
+      "x": 0.783,
+      "y": 0.903
+    },
+    {
+      "hold": true,
+      "key": "q",
+      "name": "Q (MISC)",
+      "x": 0.8009,
+      "y": 0.1605
+    },
+    {
+      "hold": true,
+      "key": "4",
+      "name": "4 (MISC)",
+      "x": 0.8423,
+      "y": 0.1571
+    },
+    {
+      "hold": true,
+      "key": "enter",
+      "name": "Xác nhận",
+      "x": 0.6673,
+      "y": 0.8326
+    },
+    {
+      "hold": true,
+      "key": "mouse_x1",
+      "name": "Bắn nhanh (XB1)",
+      "x": 0.8265,
+      "y": 0.7066
+    },
+    {
+      "hold": true,
+      "key": "wheel_down",
+      "name": "Cuộn xuống (Súng 3)",
+      "x": 0.9843,
+      "y": 0.1351
+    },
+    {
+      "hold": true,
+      "key": "wheel_up",
+      "name": "Cuộn lên (Súng 1)",
+      "x": 0.9149,
+      "y": 0.139
+    }
+  ],
+  "joystick": {
+    "down": "s",
+    "forwardBoost": 1,
+    "left": "a",
+    "radius": 0.073,
+    "reverseBoost": 1,
+    "right": "d",
+    "smartReverse": false,
+    "up": "w",
+    "x": 0.1677,
+    "y": 0.7551
+  },
+  "look": {
+    "invertY": false,
+    "radius": 0.5,
+    "sensX": 1.0,
+    "sensY": 0.65,
+    "x": 0.56,
+    "y": 0.5,
+    "smoothing": 0.0
+  },
+  "orientation": "landscape-a",
+  "toggleKey": "lctrl",
+  "tools": []
+}
